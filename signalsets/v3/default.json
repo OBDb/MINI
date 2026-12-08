@@ -13,13 +13,12 @@
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "DD68"}, "freq": 1,
   "signals": [
-    {"id": "MINI_HVBAT_VOLT", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV battery voltage"},
-    {"id": "MINI_HVBAT_V_V2", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
+    {"id": "MINI_HVBAT_VOLT", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"},
+    {"id": "MINI_HVBAT_V_V2", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV battery voltage"}
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "DD69"}, "freq": 1,
   "signals": [
-    {"id": "MINI_HVBAT_CURR", "path": "Battery", "fmt": { "len": 32, "max": 10000, "min": -10000, "div": 100, "sign": true, "unit": "amps" }, "name": "HV battery current"},
-    {"id": "MINI_HVBAT_C",    "path": "Battery", "fmt": { "len": 32, "max": 10000, "min": -10000, "div": 100, "sign": true, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
+    {"id": "MINI_HVBAT_CURR", "path": "Battery", "fmt": { "len": 32, "max": 10000, "min": -10000, "div": 100, "sign": true, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "DDBC"}, "freq": 1,
   "signals": [
@@ -30,8 +29,8 @@
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "DDBF"}, "freq": 5,
   "signals": [
-    {"id": "MINI_HVBAT_CELL_V_MIN", "path": "Engine", "fmt": {           "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Lowest cell voltage"},
-    {"id": "MINI_HVBAT_CELL_V_MAX", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Highest cell voltage"}
+    {"id": "MINI_HVBAT_CELL_V_MIN_V2", "path": "Engine", "fmt": {           "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Lowest cell voltage"},
+    {"id": "MINI_HVBAT_CELL_V_MAX_V2", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Highest cell voltage"}
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "DDC0"}, "freq": 30,
   "signals": [
@@ -79,13 +78,14 @@
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54D"}, "freq": 5,
   "signals": [
-    {"id": "MINI_BAT_V",   "path": "Battery", "fmt": { "len": 16, "max": 655,    "div": 100, "unit": "volts" }, "name": "Battery voltage"},
-    {"id": "MINI_HVBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
+    {"id": "MINI_BAT_V",      "path": "Battery", "fmt": { "len": 16, "max": 655,    "div": 100, "unit": "volts" }, "name": "Battery voltage"},
+    {"id": "MINI_HVBAT_V_07", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV battery voltage"},
+    {"id": "MINI_HVBAT_V",    "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E553"}, "freq": 5,
   "signals": [
-    {"id": "MINI_HVBAT_CELL_V_MIN_V2", "path": "Battery", "fmt": {           "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, min"},
-    {"id": "MINI_HVBAT_CELL_V_MAX_V2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, max"}
+    {"id": "MINI_HVBAT_CELL_V_MIN", "path": "Battery", "fmt": {           "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, min"},
+    {"id": "MINI_HVBAT_CELL_V_MAX", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, max"}
   ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E554"}, "freq": 30,
   "signals": [
@@ -195,7 +195,7 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4015"}, "freq": 1,
   "signals": [
-    {"id": "MINI_IAT", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 150, "unit": "celsius" }, "name": "Intake air temperature"}
+    {"id": "MINI_IAT", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 150, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "402B"}, "freq": 10,
   "signals": [
@@ -247,8 +247,9 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4402"}, "freq": 1,
   "signals": [
-    {"id": "MINI_EOT_8", "path": "Engine", "fmt": {          "len": 8, "max": 195,   "min": -60,           "add": -60, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"},
-    {"id": "MINI_EOT",   "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 127.5,             "div": 2,             "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "MINI_EOT_8",   "path": "Engine", "fmt": {          "len": 8, "max": 195,   "min": -60,           "add": -60, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"},
+    {"id": "MINI_EOT",     "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 127.5,             "div": 2,             "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"},
+    {"id": "MINI_EOT_6F1", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 127.5,             "div": 2,             "unit": "celsius" }, "name": "Engine oil temperature"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4408"}, "freq": 5,
   "signals": [
@@ -272,11 +273,11 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4650"}, "freq": 30,
   "signals": [
-    {"id": "MINI_4650", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "nullmin": -47.25, "unit": "celsius" }, "name": "Transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
+    {"id": "MINI_4650", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "nullmin": -47.25, "unit": "celsius" }, "name": "Transmission temperature"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4807"}, "freq": 1,
   "signals": [
-    {"id": "MINI_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed", "suggestedMetric": "engineSpeed"}
+    {"id": "MINI_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "480B"}, "freq": 1,
   "signals": [
@@ -288,7 +289,7 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A21"}, "freq": 1,
   "signals": [
-    {"id": "MINI_COOLANT_FILT", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Coolant temperature, filtered", "suggestedMetric": "engineCoolantTemperature"}
+    {"id": "MINI_COOLANT_FILT", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Coolant temperature, filtered"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A2D"}, "freq": 0.25,
   "signals": [
@@ -364,7 +365,7 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5640"}, "freq": 1,
   "signals": [
-    {"id": "MINI_LAMBDA_PROBE", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 4096, "unit": "scalar" }, "name": "Actual lambda from probe", "suggestedMetric": "o2Lambda"}
+    {"id": "MINI_LAMBDA_PROBE", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 4096, "unit": "scalar" }, "name": "Actual lambda from probe"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "56D7"}, "freq": 1,
   "signals": [
@@ -376,7 +377,7 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5805"}, "freq": 5,
   "signals": [
-    {"id": "MINI_ECT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
+    {"id": "MINI_ECT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "580F"}, "freq": 5,
   "signals": [
@@ -384,15 +385,15 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5813"}, "freq": 0.25,
   "signals": [
-    {"id": "MINI_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 191.25, "mul": 0.75, "unit": "percent" }, "name": "Engine load"}
+    {"id": "MINI_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 191.25, "mul": 0.75, "unit": "percent" }, "name": "Engine load", "suggestedMetric": "engineLoad"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5816"}, "freq": 1,
   "signals": [
-    {"id": "MINI_LAMBDA_SETPOINT", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 16, "div": 65536, "unit": "scalar" }, "name": "Lambda target", "suggestedMetric": "commandedLambda"}
+    {"id": "MINI_LAMBDA_SETPOINT", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 16, "div": 65536, "unit": "scalar" }, "name": "Lambda target"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5822"}, "freq": 1,
   "signals": [
-    {"id": "MINI_OIL_TEMP_V2", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -40, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature, variant 2", "suggestedMetric": "engineOilTemperature"}
+    {"id": "MINI_OIL_TEMP_V2", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -40, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature, variant 2"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "582C"}, "freq": 1,
   "signals": [
@@ -405,7 +406,7 @@
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "583B"}, "freq": 15,
   "signals": [
     {"id": "MINI_FUEL_TANK2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel tank level #2"},
-    {"id": "MINI_FUEL_LEVEL", "path": "Fuel",   "fmt": { "len": 8, "max": 100, "unit": "liters" }, "name": "Fuel tank level",    "suggestedMetric": "fuelTankLevel"}
+    {"id": "MINI_FUEL_LEVEL", "path": "Fuel",   "fmt": { "len": 8, "max": 100, "unit": "liters" }, "name": "Fuel tank level"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5853"}, "freq": 30,
   "signals": [
@@ -413,7 +414,7 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "586A"}, "freq": 5,
   "signals": [
-    {"id": "MINI_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 30, "div": 50, "sign": true, "unit": "volts" }, "name": "Battery voltage", "suggestedMetric": "starterBatteryVoltage"}
+    {"id": "MINI_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 30, "div": 50, "sign": true, "unit": "volts" }, "name": "Battery voltage"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "586F"}, "freq": 1,
   "signals": [
@@ -575,8 +576,8 @@
   ]},
 { "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "dbg": true, "cmd": {"22": "DA25"}, "freq": 1,
   "signals": [
-    {"id": "MINI_EOT_6F1_6F1", "path": "Engine", "fmt": { "len": 16, "max": 500, "min": -500, "add": -48, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "MINI_EOT_V2",      "path": "Engine", "fmt": { "len": 16, "max": 500, "min": -500, "add": -48, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "MINI_EOT_6F1_6F1", "path": "Engine", "fmt": { "len": 16, "max": 500, "min": -500, "add": -48, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"},
+    {"id": "MINI_EOT_V2",      "path": "Engine", "fmt": { "len": 16, "max": 500, "min": -500, "add": -48, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature"}
   ]},
 { "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "dbg": true, "cmd": {"22": "DA28"}, "freq": 1,
   "signals": [
@@ -735,7 +736,7 @@
   ]},
 { "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "dbg": true, "cmd": {"22": "DB57"}, "freq": 1,
   "signals": [
-    {"id": "MINI_B_MODE", "path": "Transmission", "fmt": {"bix": 32, "len": 1, "max": 1, "unit": "offon" }, "name": "B mode, strong regeneration", "description": "Byte 4 is FF in B and 00 otherwise. The ECU does not answer while DC charging."}
+    {"id": "MINI_B_MODE", "path": "Transmission", "fmt": {"bix": 32, "len": 1, "max": 1, "unit": "offon" }, "name": "B mode, strong regeneration", "description": "Byte 4 is FF in B and 00 otherwise. The ECU does not answer while DC charging. Layout and readings from the iX1."}
   ]},
 { "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "dbg": true, "cmd": {"22": "DB99"}, "freq": 1,
   "signals": [
@@ -743,6 +744,13 @@
   ]},
 { "hdr": "6F1", "rax": "63A", "eax": "3A", "fcm1": true, "dbg": true, "cmd": {"22": "E5B0"}, "freq": 1,
   "signals": [
+    {"id": "MINI_GEAR_SHIFT_3A", "path": "Transmission", "name": "Shift gear", "description": "Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging. Layout and readings from the iX1.", "fmt": {"len": 8, "map": {
+          "5": { "description": "Drive",   "value": "DRIVE" },
+          "6": { "description": "Neutral", "value": "NEUTRAL" },
+          "7": { "description": "Reverse", "value": "REVERSE" },
+          "8": { "description": "Park",    "value": "PARK" }
+        }}
+    },
     {"id": "MINI_GEAR_SHIFT_V2", "path": "Transmission", "name": "Shift gear", "description": "Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging.", "suggestedMetric": "gearSelector", "fmt": {"len": 8, "map": {
           "5": { "description": "Drive",   "value": "DRIVE" },
           "6": { "description": "Neutral", "value": "NEUTRAL" },
@@ -823,7 +831,7 @@
     {"id": "MINI_NBT_WHL_SPD_3", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "kilometersPerHour" }, "name": "Wheel sensor speed 3"},
     {"id": "MINI_NBT_WHL_SPD_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "kilometersPerHour" }, "name": "Wheel sensor speed 4"},
     {"id": "MINI_GPS_SPD",       "path": "Engine", "fmt": {"bix": 80, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "kilometersPerHour" }, "name": "Speed from satellite positioning"},
-    {"id": "MINI_D030_RAW_6",    "path": "Engine", "fmt": {"bix": 80, "len": 16, "max": 65535,                              "unit": "scalar"            }, "name": "Sixth word, raw",                  "description": "Reads about half the knots word on 2016 and 2017; reads 21 to 6411 on 2012 with every wheel speed 0"}
+    {"id": "MINI_D030_RAW_6",    "path": "Engine", "fmt": {"bix": 80, "len": 16, "max": 65535,                              "unit": "scalar"            }, "name": "Sixth word, raw",                  "description": "Reads about half the knots word on 2016 and 2017; reads 21 to 6411 on 2012 with every wheel speed 0 Layout and readings from the X3."}
   ]},
 { "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D031"}, "freq": 1,
   "signals": [
@@ -832,11 +840,12 @@
   ]},
 { "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D107"}, "freq": 0.25,
   "signals": [
-    {"id": "MINI_VSS_V2", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "Speedometer vehicle speed"}
+    {"id": "MINI_VSS_63", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "description": "Speedometer vehicle speed Layout and readings from the iX1."},
+    {"id": "MINI_VSS_V2", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed",                                                   "description": "Speedometer vehicle speed"}
   ]},
 { "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D112"}, "freq": 5,
   "signals": [
-    {"id": "MINI_AAT_V2", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
+    {"id": "MINI_AAT_63", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
 { "hdr": "6F1", "rax": "678", "eax": "78", "fcm1": true, "dbg": true, "cmd": {"22": "D85C"}, "freq": 5,
   "signals": [
