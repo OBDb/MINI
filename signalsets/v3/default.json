@@ -7,6 +7,10 @@
     {"id": "MINI_OIL_CHANGE_DIST",     "path": "Fluids", "fmt": {"bix": 304, "len": 32, "max": 1000000,                                 "unit": "kilometers" }, "name": "Distance since last oil change"},
     {"id": "MINI_DIST_SINCE_OIL",      "path": "Trips",  "fmt": {"bix": 304, "len": 32, "max": 4294967295,                              "unit": "kilometers" }, "name": "Distance since last oil change"}
   ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "2540"}, "freq": 30,
+  "signals": [
+    {"id": "MINI_ODO_V2", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "6335"}, "freq": 15,
   "signals": [
     {"id": "MINI_HVBAT_SOH", "path": "Battery", "fmt": {"bix": 24, "len": 8, "max": 100, "unit": "percent" }, "name": "HV battery health", "suggestedMetric": "stateOfHealth"}
@@ -3352,6 +3356,10 @@
     {"id": "MINI_TPMS_RX_RR",     "path": "Tires", "fmt": {"bix": 96,  "len": 8,  "max": 255,                                                                                                         "unit": "percent" },               "name": "Tire sensor reception, rear right"},
     {"id": "MINI_TPMS_RX_RR_F48", "path": "Tires", "fmt": {"bix": 96,  "len": 8,  "max": 255,                                                                                                         "unit": "scalar"  },               "name": "Tire sensor reception code, raw, rear right", "description": "0 while the sensor reports; 146-159 on replies with no pressure or temperature. Not a percentage."},
     {"id": "MINI_TPMS_BAT_RR",    "path": "Tires", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 65535,                                                                                                           "unit": "scalar" },                                                     "name": "Rear right tire sensor battery life, months"}
+  ]},
+{ "hdr": "6F1", "rax": "62A", "eax": "2A", "fcm1": true, "dbg": true, "cmd": {"22": "A9FB"}, "freq": 5,
+  "signals": [
+    {"id": "MINI_12V", "path": "Battery", "fmt": { "len": 16, "max": 65.5, "div": 1000, "unit": "volts" }, "name": "12 V supply voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "dbg": true, "cmd": {"22": "DB57"}, "freq": 1,
   "signals": [
